@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文字数カウント｜文章をかんたんに数えられる無料ツール</title>
+  <meta name="description" content="文章の文字数をかんたんに確認できる無料ツールです。レポートや原稿、SNS投稿文の文字数チェックに使えます。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>文字数カウント</h1>
+
+    <p class="description">
+      文章の文字数をかんたんに確認できるツールです。<br>
+      レポートや原稿、SNSの投稿文など、文字数が気になるときに気軽に使ってください。
+    </p>
+
+    <textarea id="textInput" placeholder="ここに文章を入力してください"></textarea>
+    <button id="countButton">カウントする</button>
+
+    <div class="options">
+      <label>
+        <input type="checkbox" id="countSpace" checked>
+        空白を文字数に含める
+      </label>
+    </div>
+
+    <p class="count">
+      文字数：<span id="count">0</span>
+    </p>
+
+    <div class="ad">
+      広告
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
